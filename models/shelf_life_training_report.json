@@ -1,0 +1,29 @@
+{
+    "total_records": 4200,
+    "training_records": 3360,
+    "testing_records": 840,
+    "rejected_records": 0,
+    "supported_foods": [
+        "apple",
+        "banana",
+        "beef",
+        "carrot",
+        "chicken",
+        "cucumber",
+        "fish",
+        "mango",
+        "milk",
+        "onion",
+        "orange",
+        "paneer",
+        "potato",
+        "tomato"
+    ],
+    "target_sources": {
+        "synthetic_simulation_NOT_measured": 4200
+    },
+    "MAE_days": 0.7421,
+    "RMSE_days": 1.43,
+    "synthetic_only": true,
+    "warning": "Synthetic target values: pipeline testing only. Metrics do not represent real-world shelf-life accuracy."
+}

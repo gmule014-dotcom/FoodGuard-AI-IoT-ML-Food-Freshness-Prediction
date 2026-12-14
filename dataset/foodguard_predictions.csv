@@ -1,0 +1,2 @@
+timestamp,fruit_type,mq135,mq3,mq4,temperature,humidity,days_stored,predicted_freshness,vote_agreement
+2026-12-11T22:08:10,Banana,250,120,100,25,60,1,Fresh,95.0

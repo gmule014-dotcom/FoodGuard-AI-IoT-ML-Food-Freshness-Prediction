@@ -1,0 +1,11 @@
+timestamp,gas_adc,temperature_c,humidity_pct,food_category,sample_id,data_source
+2026-12-08 10:00:00,245,4.2,62.5,1,SIM-FV-001,simulated_pipeline_test
+2026-12-08 10:00:20,271,4.3,63.0,2,SIM-DA-001,simulated_pipeline_test
+2026-12-08 10:00:40,318,5.1,65.2,3,SIM-MF-001,simulated_pipeline_test
+2026-12-08 10:01:00,229,3.9,60.8,1,SIM-FV-002,simulated_pipeline_test
+2026-12-08 10:01:20,355,6.0,68.1,2,SIM-DA-002,simulated_pipeline_test
+2026-12-08 10:01:40,402,5.7,70.4,3,SIM-MF-002,simulated_pipeline_test
+2026-12-08 10:02:00,263,4.5,64.1,1,SIM-FV-003,simulated_pipeline_test
+2026-12-08 10:02:20,296,4.8,66.0,2,SIM-DA-003,simulated_pipeline_test
+2026-12-08 10:02:40,377,6.2,72.3,3,SIM-MF-003,simulated_pipeline_test
+2026-12-08 10:03:00,251,4.1,61.7,1,SIM-FV-004,simulated_pipeline_test

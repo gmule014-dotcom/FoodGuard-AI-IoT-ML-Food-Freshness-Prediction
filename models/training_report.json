@@ -1,0 +1,65 @@
+{
+  "model_version": 2,
+  "algorithm": "Custom Pure Python Random Forest",
+  "foods_in_training_data": [
+    "apple",
+    "banana",
+    "beef",
+    "carrot",
+    "chicken",
+    "cucumber",
+    "fish",
+    "mango",
+    "milk",
+    "onion",
+    "orange",
+    "paneer",
+    "potato",
+    "tomato"
+  ],
+  "training_rows": 3360,
+  "testing_rows": 840,
+  "rejected_rows": [],
+  "evaluation": {
+    "accuracy": 0.9952,
+    "confusion_matrix": {
+      "Fresh": {
+        "Fresh": 277,
+        "Semi-Fresh": 3,
+        "Spoiled": 0
+      },
+      "Semi-Fresh": {
+        "Fresh": 0,
+        "Semi-Fresh": 280,
+        "Spoiled": 0
+      },
+      "Spoiled": {
+        "Fresh": 0,
+        "Semi-Fresh": 1,
+        "Spoiled": 279
+      }
+    },
+    "per_class": {
+      "Fresh": {
+        "precision": 1.0,
+        "recall": 0.9893,
+        "f1_score": 0.9946,
+        "support": 280
+      },
+      "Semi-Fresh": {
+        "precision": 0.9859,
+        "recall": 1.0,
+        "f1_score": 0.9929,
+        "support": 280
+      },
+      "Spoiled": {
+        "precision": 1.0,
+        "recall": 0.9964,
+        "f1_score": 0.9982,
+        "support": 280
+      }
+    }
+  },
+  "synthetic_data_warning": "Metrics on synthetic data do not establish real-world food freshness accuracy.",
+  "trained_at_utc": "2026-12-11T21:37:17.723991+00:00"
+}
